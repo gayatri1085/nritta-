@@ -1,0 +1,4 @@
+model.json is derived from the Bharatanatyam Mudra Dataset by Jisha Raj R and co-authors
+https://github.com/jisharajr/Bharatanatyam-Mudra-Dataset
+Licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). model.json is shared under the same license.
+Changes: images were reduced to MediaPipe hand landmarks and used to train small neural networks.

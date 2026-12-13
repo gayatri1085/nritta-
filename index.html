@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nritta Mirror: Bharatanatyam posture and mudra coach</title>
+<style>
+:root{--bg:#1d1233;--panel:#2b1d49;--ink:#f6efe2;--gold:#e8b23a;--ok:#4cc38a;--bad:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(260px,1fr);gap:16px;padding:16px}
+@media(max-width:800px){main{grid-template-columns:1fr}}
+h1{font:600 1.6rem Georgia,serif;color:var(--gold);margin:0 0 8px}
+canvas{width:100%;background:#000;border:3px solid var(--gold);border-radius:120px 120px 8px 8px}
+button,select{font:inherit;padding:8px 12px;margin:0 6px 8px 0;border-radius:6px;border:1px solid var(--gold);background:var(--panel);color:var(--ink);cursor:pointer}
+section{background:var(--panel);border-radius:8px;padding:12px;margin-bottom:12px}
+#mudra{font:600 2rem Georgia,serif;color:var(--gold)}
+li{list-style:none;margin:4px 0}ul{padding:0;margin:0}.ok{color:var(--ok)}.bad{color:var(--bad)}
+</style></head><body><main>
+<div><h1>Nritta Mirror</h1>
+<button id="start">Start camera</button>
+<select id="legs" aria-label="Leg position"><option value="araimandi">Araimandi</option><option value="samapada">Standing (samapada)</option><option value="muzhumandi">Muzhumandi</option><option value="off">Don't check legs</option></select>
+<select id="arms" aria-label="Arm position"><option value="natyarambham">Natyarambham arms</option><option value="off">Free arms</option></select>
+<canvas id="view" width="1280" height="720"></canvas>
+<button id="ref">Save my pose as reference (5 s)</button><button id="clear">Clear reference</button><button id="voice">Voice cues: off</button><button id="reset">Reset score</button>
+</div>
+<div>
+<section><div id="mudra">No hand yet</div><div id="status">Press Start camera.</div></section>
+<section><h2>Posture now</h2><ul id="checks"></ul></section>
+<section><h2>Practice score</h2><div id="score">Not started</div><ul id="report"></ul></section>
+<section><small>Angle ranges are starting values, not a certified standard. Have your guru pose correct you, then save that as your reference. Mudra data: Jisha Raj R et al., CC BY-SA 4.0.</small></section>
+</div></main><script type="module" src="app.js"></script></body></html>
